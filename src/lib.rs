@@ -301,6 +301,7 @@ mod tests {
     fn fuser_finds_open_files() {
         // build a fake proc tree: <root>/1234/fd/3 -> target file
         let dir = std::env::temp_dir().join(format!("fuser-{}", std::process::id()));
+        fs::create_dir_all(&dir).unwrap();
         let target = dir.join("data.bin");
         fs::write(&target, b"x").unwrap();
         let fd = dir.join("1234/fd");
