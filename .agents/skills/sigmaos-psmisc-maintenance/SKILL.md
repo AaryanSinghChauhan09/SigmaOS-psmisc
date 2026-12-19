@@ -1,6 +1,6 @@
 ---
 name: sigmaos-psmisc-maintenance
-description: Maintain SigmaOS-psmisc (system): Psmisc
+description: "Maintain SigmaOS-psmisc (system): Psmisc"
 ---
 
 # SigmaOS-psmisc Maintenance & Parity Skill
