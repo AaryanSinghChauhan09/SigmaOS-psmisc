@@ -1,6 +1,6 @@
 # SigmaOS-psmisc
 
-- **Description:** Psmisc
+- **Description:** SigmaOS-psmisc — System Utilities component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~407 non-empty LOC
 - **Tests:** `tests/` present
