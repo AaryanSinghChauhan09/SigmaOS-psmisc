@@ -3,7 +3,7 @@ name = "SigmaOS-psmisc"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS-psmisc — System Utilities component for SigmaOS."
+description = "psmisc — /proc-based process utilities (pstree, killall matching,"
 upstream = []
 
 [contract]
