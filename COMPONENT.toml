@@ -7,7 +7,7 @@ description = "psmisc — /proc-based process utilities (pstree, killall matchin
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-psmisc"]
 depends_on = []
 
 [maturity]
