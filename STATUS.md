@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Psmisc
+- **Description:** psmisc — /proc-based process utilities (pstree, killall matching,
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-psmisc` · Version `0.1.0` · Kind `system_utilities` · Category `System Utilities`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
