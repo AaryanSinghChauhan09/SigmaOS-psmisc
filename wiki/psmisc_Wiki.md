@@ -4,7 +4,7 @@ Psmisc
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-psmisc`
 - **Maturity:** Implemented
 - **Language:** rust
 
