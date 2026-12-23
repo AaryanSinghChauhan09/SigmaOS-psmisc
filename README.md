@@ -1,6 +1,6 @@
 # SigmaOS-psmisc
 
-- **Description:** psmisc — /proc-based process utilities (pstree, killall matching,
+- **Description:** /proc-based process utilities (pstree, killall matching,
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~407 non-empty LOC
 - **Tests:** `tests/` present

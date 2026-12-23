@@ -4,7 +4,7 @@ Psmisc
 
 ## Overview
 
-`SigmaOS-psmisc` — psmisc — /proc-based process utilities (pstree, killall matching,. It follows the fleet-wide
+`SigmaOS-psmisc` — /proc-based process utilities (pstree, killall matching,. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
